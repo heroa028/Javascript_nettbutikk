@@ -26,18 +26,22 @@
                     <a href="produkter.html">Produkter</a>
                     <a href="#">Kontakt oss</a>
                     <a href="index.html">Hjem</a>
-                </div>
+                </div>  
             </div>
         </nav>
       
 
 <h2 class="Handlekurvo">Handlekurv</h2>
+<!-- Her vises produktene som er lagt i handlekurven -->
 <div id="Produ"></div>
+<!-- Her vises totalprisen -->
 <div id="totalPris"></div>
-<script src="Javascript/script.js" defer></script>
-        
 
-<script src="Javascript/klikk.js"></script>
-<script src="Javascript/handlekurv.js"></script>
+    <!-- handlekurv.js lastes først fordi handlekurv-visning.js trenger produkter-arrayet -->
+    <script src="Javascript/klikk.js"></script>
+    <script src="Javascript/handlekurv.js"></script>
+    <!-- handlekurv-visning.js lastes sist og viser innholdet i handlekurven -->
+    <script src="Javascript/handlekurv-visning.js"></script>
 </body>
+
 </html>

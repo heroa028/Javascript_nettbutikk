@@ -2,8 +2,10 @@
 const container = document.getElementById("Galleri");
 const produContainer = document.getElementById("Produ");
 
-// Lager en tom handlekurv
-let handlekurv = [];
+// Laster handlekurven fra localStorage (slik at den huskes mellom sider)
+// JSON.parse gjør om tekststrengen tilbake til et array
+// Hvis ingenting er lagret ennå, starter vi med et tomt array
+let handlekurv = JSON.parse(localStorage.getItem("handlekurv")) || [];
 
 // VISER ALLE PRODUKTENE I GALLERIET
 
@@ -37,6 +39,10 @@ knapper.forEach((knapp) => {
 
     // Legger produktet til i handlekurven
     handlekurv.push(valgtProdukt);
+
+    // Lagrer handlekurven i localStorage så den huskes når man bytter side
+    // JSON.stringify gjør om arrayet til en tekststreng som kan lagres
+    localStorage.setItem("handlekurv", JSON.stringify(handlekurv));
 
     // Oppdaterer antallet produkter
     oppdaterAntall();
@@ -96,7 +102,7 @@ const lukkKurv = document.getElementById("lukkKurv");
 
 kurvKnapp.addEventListener("click", () => {
   // Viser oppdatert innhold i handlekurven
-  visHandlekurv();
+  visHandlekurv();  
 
   // Åpner popup-vinduet
   kurvPopup.style.display = "flex";
