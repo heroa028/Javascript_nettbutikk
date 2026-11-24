@@ -228,4 +228,30 @@ background-color: rgb(153, 146, 146,0.6);
   color: #525252;
   padding-left: 25vw;
 }
+.Produkt2{
+    margin: 4vh;
+    flex: 0 0 240px;
+    scroll-snap-align: start;
+    border: 1px solid rgb(252, 251, 251);
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: #525252;
+    padding: 16px;
+    transition: transform 0.5s;
+    width: 20vw
+}
+.Produkt2 button:hover{
+  background-color:gray;
+  color: white;
+  border-radius: 0.4vh;
+  border: solid, black;
+}
+.Produkt2 img{
+  height: 15vh;
+  width: auto;
+}
+.Handle{
+  display: flex;
+  justify-content: center;
+}
 
