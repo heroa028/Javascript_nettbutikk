@@ -42,7 +42,9 @@ knapper.forEach((knapp) => {
 
     // Lagrer handlekurven i localStorage så den huskes når man bytter side
     // JSON.stringify gjør om arrayet til en tekststreng som kan lagres
-    localStorage.setItem("handlekurv", JSON.stringify(handlekurv));
+    localStorage.setItem("handlekurv", JSON.stringify(handlekurv
+
+    ));
 
     // Oppdaterer antallet produkter
     oppdaterAntall();
@@ -111,6 +113,6 @@ kurvKnapp.addEventListener("click", () => {
 // LUKKER HANDLEKURVEN NÅR MAN TRYKKER PÅ LUKK
 
 lukkKurv.addEventListener("click", () => {
-  // Skjuler popup-vinduet
+  // Skjuler popup-vindueta
   kurvPopup.style.display = "none";
 });
